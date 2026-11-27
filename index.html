@@ -1,101 +1,193 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ООО «Наркологическая клиника „И вас вылечат“»</title>
-  <style>
-    :root { --p: #0d9488; --pd: #0f766e; --bg: #f1f5f9; --s: #fff; --t: #0f172a; --m: #64748b; --b: #e2e8f0; --fs: 16px; }
-    body.acc { --p: #000; --pd: #222; --bg: #fff; --s: #fff; --t: #000; --m: #000; --b: #000; --fs: 21px; letter-spacing: 0.04em; }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: system-ui, -apple-system, sans-serif; font-size: var(--fs); line-height: 1.6; color: var(--t); background: var(--bg); }
-    .c { max-width: 1120px; margin: 0 auto; padding: 0 18px; }
-    .top { background: #0f172a; color: #fff; padding: 8px 0; font-size: 0.85em; }
-    body.acc .top { background: #fff; color: #000; border-bottom: 2px solid #000; }
-    .top-in { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; }
-    .bv { background: rgba(255,255,255,0.15); border: 1px solid #fff; color: #fff; padding: 4px 12px; border-radius: 99px; cursor: pointer; font-weight: 600; }
-    body.acc .bv { background: #fff; color: #000; border-color: #000; }
-    header { background: rgba(255,255,255,0.92); backdrop-filter: blur(10px); border-bottom: 1px solid var(--b); position: sticky; top: 0; z-index: 90; }
-    .hm { display: flex; justify-content: space-between; align-items: center; padding: 12px 0; flex-wrap: wrap; gap: 12px; }
-    .logo { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--t); }
-    .licon { width: 42px; height: 42px; background: linear-gradient(135deg, #0d9488, #0284c7); color: #fff; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-weight: 900; font-size: 22px; }
-    body.acc .licon { background: #000; }
-    nav { display: flex; gap: 16px; flex-wrap: wrap; }
-    nav a { text-decoration: none; color: var(--t); font-weight: 500; font-size: 0.92em; }
-    .btn { background: var(--p); color: #fff; border: none; padding: 10px 16px; border-radius: 10px; font-weight: 600; cursor: pointer; text-decoration: none; display: inline-block; font-size: 0.92em; }
-    .bo { background: transparent; color: var(--p); border: 2px solid var(--p); }
-    .hero { padding: 44px 0; background: linear-gradient(135deg, #f0fdfa, #f8fafc); border-bottom: 1px solid var(--b); }
-    body.acc .hero { background: #fff; }
-    .hg { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 28px; align-items: center; }
-    .badge { display: inline-block; background: #ccfbf1; color: #0f766e; padding: 4px 12px; border-radius: 99px; font-size: 0.8em; font-weight: 700; margin-bottom: 10px; }
-    h1 { font-size: 2em; line-height: 1.2; margin-bottom: 12px; }
-    .retro { background: #fef3c7; border: 2px solid #f59e0b; border-radius: 18px; padding: 20px; text-align: center; color: #78350f; }
-    body.acc .retro { background: #fff; border-color: #000; color: #000; }
-    section { padding: 44px 0; }
-    h2 { font-size: 1.65em; margin-bottom: 8px; }
-    .sub { color: var(--m); margin-bottom: 22px; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 18px; }
-    .card { background: var(--s); border: 1px solid var(--b); border-radius: 14px; padding: 20px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 4px 12px rgba(0,0,0,0.04); }
-    body.acc .card { border: 2px solid #000; box-shadow: none; }
-    .tag { font-size: 0.75em; font-weight: 700; color: var(--p); text-transform: uppercase; margin-bottom: 6px; }
-    .price { font-weight: 800; color: var(--pd); margin-top: 14px; font-size: 1.1em; }
-    .calc { background: var(--s); border: 1px solid var(--b); border-radius: 16px; padding: 24px; display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: center; }
-    .sg { margin-bottom: 14px; }
-    .sg label { display: flex; justify-content: space-between; font-weight: 600; margin-bottom: 4px; }
-    input[type="range"] { width: 100%; accent-color: var(--p); }
-    .cres { background: #0f172a; color: #fff; padding: 20px; border-radius: 14px; }
-    body.acc .cres { background: #fff; color: #000; border: 2px solid #000; }
-    .pval { font-size: 2.2em; font-weight: 900; color: #2dd4bf; margin: 6px 0; }
-    body.acc .pval { color: #000; }
-    .tw { overflow-x: auto; background: var(--s); border: 1px solid var(--b); border-radius: 12px; }
-    table { width: 100%; border-collapse: collapse; text-align: left; font-size: 0.9em; }
-    th, td { padding: 12px 14px; border-bottom: 1px solid var(--b); }
-    th { background: #f8fafc; }
-    .sinp { width: 100%; max-width: 380px; padding: 10px 14px; border: 1px solid var(--b); border-radius: 10px; margin-bottom: 14px; font-size: 0.95em; }
-    footer { background: #0f172a; color: #cbd5e1; padding: 44px 0 85px; font-size: 0.88em; }
-    body.acc footer { background: #fff; color: #000; border-top: 3px solid #000; }
-    .fg { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 24px; margin-bottom: 24px; }
-    footer h4 { color: #fff; margin-bottom: 10px; }
-    body.acc footer h4 { color: #000; }
-    footer a { color: #5eead4; display: block; margin-bottom: 6px; text-decoration: none; }
-    body.acc footer a { color: #000; text-decoration: underline; }
-    .cb { position: fixed; bottom: 0; left: 0; right: 0; background: #1e293b; color: #fff; padding: 12px 18px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; z-index: 150; font-size: 0.84em; }
-    .cw { position: fixed; bottom: 64px; right: 18px; z-index: 140; }
-    .modal { display: none; position: fixed; inset: 0; background: rgba(15,23,42,0.75); align-items: center; justify-content: center; padding: 16px; z-index: 250; }
-    .modal.active { display: flex; }
-    .mc { background: var(--s); color: var(--t); padding: 24px; border-radius: 14px; max-width: 480px; width: 100%; max-height: 90vh; overflow-y: auto; }
-    .fgp { margin-bottom: 10px; }
-    .fgp label { display: block; margin-bottom: 4px; font-weight: 600; font-size: 0.88em; }
-    .fgp input, .fgp select { width: 100%; padding: 9px; border: 1px solid var(--b); border-radius: 8px; }
-    .chist { height: 200px; overflow-y: auto; border: 1px solid var(--b); border-radius: 10px; padding: 10px; background: var(--bg); margin: 10px 0; display: flex; flex-direction: column; gap: 8px; }
-    .msg { padding: 8px 12px; border-radius: 10px; max-width: 82%; font-size: 0.9em; }
-    .bot { background: #e2e8f0; color: #0f172a; align-self: flex-start; }
-    .usr { background: var(--p); color: #fff; align-self: flex-end; }
-    .toast { position: fixed; top: 76px; right: 18px; background: #0f172a; color: #fff; padding: 14px 18px; border-radius: 10px; z-index: 350; display: none; border-left: 4px solid #2dd4bf; font-size: 0.9em; }
-    @media (max-width: 768px) { .hg, .calc { grid-template-columns: 1fr; } }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ООО «Наркологическая клиника „И вас вылечат“»</title>
+<style>
+:root{--p:#0d9488;--pd:#0f766e;--bg:#f1f5f9;--s:#fff;--t:#0f172a;--m:#64748b;--b:#e2e8f0;--fs:16px}
+body.acc{--p:#000;--pd:#222;--bg:#fff;--s:#fff;--t:#000;--m:#000;--b:#000;--fs:21px;letter-spacing:.04em}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,sans-serif;font-size:var(--fs);line-height:1.6;color:var(--t);background:var(--bg)}
+.c{max-width:1120px;margin:0 auto;padding:0 18px}
+.top{background:#0f172a;color:#fff;padding:8px 0;font-size:.85em}
+body.acc .top{background:#fff;color:#000;border-bottom:2px solid #000}
+.top-in{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+.bv{background:rgba(255,255,255,.15);border:1px solid #fff;color:#fff;padding:4px 12px;border-radius:99px;cursor:pointer;font-weight:600}
+body.acc .bv{background:#fff;color:#000;border-color:#000}
+header{background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--b);position:sticky;top:0;z-index:90}
+.hm{display:flex;justify-content:space-between;align-items:center;padding:12px 0;flex-wrap:wrap;gap:12px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--t)}
+.licon{width:42px;height:42px;background:linear-gradient(135deg,#0d9488,#0284c7);color:#fff;border-radius:10px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:22px}
+body.acc .licon{background:#000}
+nav{display:flex;gap:16px;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--t);font-weight:500;font-size:.92em}
+.btn{background:var(--p);color:#fff;border:none;padding:10px 16px;border-radius:10px;font-weight:600;cursor:pointer;text-decoration:none;display:inline-block;font-size:.92em}
+.bo{background:transparent;color:var(--p);border:2px solid var(--p)}
+.hero{padding:44px 0;background:linear-gradient(135deg,#f0fdfa,#f8fafc);border-bottom:1px solid var(--b)}
+body.acc .hero{background:#fff}
+.hg{display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:center}
+.badge{display:inline-block;background:#ccfbf1;color:#0f766e;padding:4px 12px;border-radius:99px;font-size:.8em;font-weight:700;margin-bottom:10px}
+h1{font-size:2em;line-height:1.2;margin-bottom:12px}
+.retro{background:#fef3c7;border:2px solid #f59e0b;border-radius:18px;padding:22px;text-align:center;color:#78350f}
+body.acc .retro{background:#fff;border-color:#000;color:#000}
+.avatar-badge{width:96px;height:96px;margin:0 auto 10px;background:#fffbeb;border:3px solid #b45309;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:44px}
+section{padding:44px 0}
+h2{font-size:1.65em;margin-bottom:8px}
+.sub{color:var(--m);margin-bottom:22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.card{background:var(--s);border:1px solid var(--b);border-radius:14px;padding:20px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 4px 12px rgba(0,0,0,.04)}
+body.acc .card{border:2px solid #000;box-shadow:none}
+.tag{font-size:.75em;font-weight:700;color:var(--p);text-transform:uppercase;margin-bottom:6px}
+.price{font-weight:800;color:var(--pd);margin-top:14px;font-size:1.1em}
+.calc{background:var(--s);border:1px solid var(--b);border-radius:16px;padding:24px;display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}
+.sg{margin-bottom:14px}
+.sg label{display:flex;justify-content:space-between;font-weight:600;margin-bottom:4px}
+input[type="range"]{width:100%;accent-color:var(--p)}
+.cres{background:#0f172a;color:#fff;padding:20px;border-radius:14px}
+body.acc .cres{background:#fff;color:#000;border:2px solid #000}
+.pval{font-size:2.2em;font-weight:900;color:#2dd4bf;margin:6px 0}
+body.acc .pval{color:#000}
+.tw{overflow-x:auto;background:var(--s);border:1px solid var(--b);border-radius:12px}
+table{width:100%;border-collapse:collapse;text-align:left;font-size:.9em}
+th,td{padding:12px 14px;border-bottom:1px solid var(--b)}
+th{background:#f8fafc}
+.sinp{width:100%;max-width:380px;padding:10px 14px;border:1px solid var(--b);border-radius:10px;margin-bottom:14px;font-size:.95em}
+footer{background:#0f172a;color:#cbd5e1;padding:44px 0 85px;font-size:.88em}
+body.acc footer{background:#fff;color:#000;border-top:3px solid #000}
+.fg{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:24px;margin-bottom:24px}
+footer h4{color:#fff;margin-bottom:10px}
+body.acc footer h4{color:#000}
+footer a{color:#5eead4;display:block;margin-bottom:6px;text-decoration:none}
+body.acc footer a{color:#000;text-decoration:underline}
+.cb{position:fixed;bottom:0;left:0;right:0;background:#1e293b;color:#fff;padding:12px 18px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;z-index:150;font-size:.84em}
+.cw{position:fixed;bottom:64px;right:18px;z-index:140}
+.modal{display:none;position:fixed;inset:0;background:rgba(15,23,42,.75);align-items:center;justify-content:center;padding:16px;z-index:250}
+.modal.active{display:flex}
+.mc{background:var(--s);color:var(--t);padding:24px;border-radius:14px;max-width:480px;width:100%;max-height:90vh;overflow-y:auto}
+.fgp{margin-bottom:10px}
+.fgp label{display:block;margin-bottom:4px;font-weight:600;font-size:.88em}
+.fgp input,.fgp select{width:100%;padding:9px;border:1px solid var(--b);border-radius:8px}
+.chist{height:200px;overflow-y:auto;border:1px solid var(--b);border-radius:10px;padding:10px;background:var(--bg);margin:10px 0;display:flex;flex-direction:column;gap:8px}
+.msg{padding:8px 12px;border-radius:10px;max-width:82%;font-size:.9em}
+.bot{background:#e2e8f0;color:#0f172a;align-self:flex-start}
+.usr{background:var(--p);color:#fff;align-self:flex-end}
+.toast{position:fixed;top:76px;right:18px;background:#0f172a;color:#fff;padding:14px 18px;border-radius:10px;z-index:350;display:none;border-left:4px solid #2dd4bf;font-size:.9em}
+@media(max-width:768px){.hg,.calc{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
-  <div id="toast" class="toast"></div>
-  <div class="top"><div class="c top-in"><span>📍 Круглосуточно • 📞 +7 (495) 362-19-73 (Анонимно 24/7)</span><button type="button" class="bv" onclick="document.body.classList.toggle('acc')">👁 Версия для слабовидящих (ГОСТ Р 52872-2019)</button></div></div>
-  <header><div class="c hm"><a href="#" class="logo"><div class="licon">+</div><div><strong>«И вас вылечат»</strong><div style="font-size:0.8em;color:var(--m)">Клиника наркологии и отрезвления</div></div></a><nav><a href="#prog">Программы</a><a href="#calc">Калькулятор JS</a><a href="#price">Прейскурант (804н)</a><a href="#law">Сведения о МО (736)</a></nav><div style="display:flex;gap:8px;"><button type="button" class="btn bo" onclick="openM('chatM')">Чат</button><button type="button" class="btn" onclick="openM('bookM')">Вызов врача</button></div></div></header>
-  <section class="hero"><div class="c hg">
-    <div>
-      <span class="badge">Лицензия ЕГИСЗ № Л041-01137-77/00197301 • Приказы МЗ № 1034н и № 118н</span>
-      <h1>«И тебя вылечат... И меня вылечат... И вас вылечат!»</h1>
-      <p style="color:var(--m);margin-bottom:20px;">Выведение из запоя, детоксикация на дому и в стационаре, купирование абстинентного синдрома и кодирование от алкоголизма. Строго анонимно, без постановки на учёт (Приказ МЗ № 327н).</p>
-      <div style="display:flex;gap:10px;flex-wrap:wrap;"><button type="button" class="btn" onclick="openM('bookM')">Записаться анонимно</button><a href="#calc" class="btn bo">Калькулятор опьянения</a></div>
-    </div>
-    <div class="retro">
-      <svg width="130" height="130" viewBox="0 0 160 160" xmlns="http://www.w3.org/2000/svg">
-        <circle cx="80" cy="80" r="76" fill="#fffbeb" stroke="#b45309" stroke-width="3"/>
-        <rect x="34" y="34" width="18" height="12" rx="4" fill="#ec4899" stroke="#831843" stroke-width="2" transform="rotate(-25 34 34)"/>
-        <rect x="62" y="22" width="18" height="12" rx="4" fill="#3b82f6" stroke="#1e3a8a" stroke-width="2"/>
-        <rect x="92" y="24" width="18" height="12" rx="4" fill="#ec4899" stroke="#831843" stroke-width="2" transform="rotate(20 92 24)"/>
-        <rect x="114" y="42" width="18" height="12" rx="4" fill="#10b981" stroke="#065f46" stroke-width="2" transform="rotate(40 114 42)"/>
-        <path d="M42 78 C42 42, 118 42, 118 78 C122 95, 114 112, 106 112 L54 112 C46 112, 38 95, 42 78 Z" fill="#451a03"/>
-        <ellipse cx="80" cy="84" rx="28" ry="34" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
-        <path d="M58 72 Q68 66 75 72 M85 72 Q92 66 102 72" stroke="#451a03" stroke-width="2.5" fill="none"/>
-        <circle cx="68" cy="79" r="3" fill="#1e293b"/><circle cx="92" cy="79" r="3" fill="#1e293b"/>
-        <path d="M80 82 L77 92 L83 92" stroke="#92400e" stroke-width="2" fill="none"/>
-        <path d="M68 102 Q80 110 92 102" stroke="#be123c" stroke-width="3" fill="none"/>
+<div id="toast" class="toast"></div>
+<div class="top"><div class="c top-in"><div><a href="#branches" style="color:inherit;text-decoration:underline;margin-right:10px;">📍 Филиалы (2 отделения в Москве)</a> • 📞 +7 (495) 362-19-73 (Анонимно 24/7)</div><button type="button" class="bv" onclick="document.body.classList.toggle('acc')">👁 Версия для слабовидящих (ГОСТ Р 52872-2019)</button></div></div>
+<header><div class="c hm"><a href="#" class="logo"><div class="licon">+</div><div><strong>«И вас вылечат»</strong><div style="font-size:.8em;color:var(--m)">Клиника наркологии и отрезвления</div></div></a><nav><a href="#prog">Программы</a><a href="#calc">Калькулятор</a><a href="#price">Прейскурант</a><a href="#branches">Филиалы</a><a href="#law">Лицензия и 152-ФЗ</a></nav><div style="display:flex;gap:8px;"><button type="button" class="btn bo" onclick="openM('chatM')">Онлайн-чат</button><button type="button" class="btn" onclick="openM('bookM')">Запись на приём</button></div></div></header>
+<section class="hero"><div class="c hg">
+<div>
+<span class="badge">Лицензия ЕГИСЗ № Л041-01137-77/00197301 • Приказы МЗ № 1034н и № 118н</span>
+<h1>«И тебя вылечат... И меня вылечат... И вас вылечат!»</h1>
+<p style="color:var(--m);margin-bottom:20px;">Выведение из запоя, детоксикация на дому и в стационаре, купирование абстинентного синдрома и кодирование от алкоголизма. Строго анонимно, без постановки на учёт (Приказ МЗ № 327н).</p>
+<div style="display:flex;gap:10px;flex-wrap:wrap;"><button type="button" class="btn" onclick="openM('bookM')">Записаться на приём</button><a href="#calc" class="btn bo">Калькулятор опьянения</a></div>
+</div>
+<div class="retro">
+<div class="avatar-badge">👩‍🦱</div>
+<div style="font-style:italic;font-weight:700;font-size:1.08em;margin-bottom:6px;">«И тебя вылечат... И меня вылечат... И вас вылечат!»</div>
+<div style="font-size:.84em;">Ульяна Андреевна Бунша • Отделение наркологии и поддержки созависимых</div>
+</div>
+</div></section>
+<section id="prog"><div class="c">
+<h2>Программы наркологической помощи</h2><p class="sub">Клинические протоколы детоксикации и лечения зависимостей (Приказ МЗ № 1034н)</p>
+<div class="grid">
+<div class="card"><div><div class="tag">Вывод из запоя</div><h3>Курс «Пейте томатный сок»</h3><p>Инфузионная детоксикация на дому и в стационаре, снятие тремора, защита печени и сердца.</p></div><div class="price">6 900 ₽ / капельница</div></div>
+<div class="card"><div><div class="tag">Стационар 24/7</div><h3>Протокол «Замуровали, демоны!»</h3><p>Купирование тяжёлого абстинентного синдрома и профилактика алкогольного делирия («белой горячки»).</p></div><div class="price">11 500 ₽ / сутки</div></div>
+<div class="card"><div><div class="tag">Кодирование 1–5 лет</div><h3>Программа «Царская трезвость»</h3><p>Медикаментозная блокада (Дисульфирам / Налтрексон) и психотерапия по методу Довженко.</p></div><div class="price">8 500 ₽ / курс</div></div>
+<div class="card"><div><div class="tag">Помощь семье</div><h3>Терапия «Ульяна Андреевна»</h3><p>Работа с созависимостью родственников и мотивация пациента на добровольное лечение.</p></div><div class="price">4 500 ₽ / сеанс</div></div>
+</div>
+</div></section>
+<section id="calc" style="background:var(--s);border-top:1px solid var(--b);border-bottom:1px solid var(--b);"><div class="c">
+<h2>Калькулятор интоксикации и подбора детоксикации</h2><p class="sub">Двигайте ползунки для расчёта промилле и времени отрезвления</p>
+<div class="calc">
+<div>
+<div class="sg"><label><span>Вес тела:</span><span id="wv">80 кг</span></label><input type="range" id="wr" min="45" max="140" value="80" oninput="upd()"></div>
+<div class="sg"><label><span>Выпито крепкого (40°):</span><span id="dv">350 мл</span></label><input type="range" id="dr" min="50" max="1500" step="50" value="350" oninput="upd()"></div>
+<div class="sg"><label><span>Прошло часов:</span><span id="tv">4 ч</span></label><input type="range" id="tr" min="0" max="24" value="4" oninput="upd()"></div>
+</div>
+<div class="cres">
+<div style="font-size:.85em;opacity:.8;">Расчётная концентрация этанола:</div>
+<div class="pval" id="po">1.65 ‰</div>
+<p id="so" style="font-size:.92em;margin-bottom:8px;">Выведение займёт: ~11 ч.</p>
+<p id="ro" style="font-size:.92em;color:#fde68a;margin-bottom:14px;">Рекомендация: Детоксикация «Пейте томатный сок» (6 900 ₽).</p>
+<button type="button" class="btn" onclick="openM('bookM')">Записаться на курс</button>
+</div>
+</div>
+</div></section>
+<section id="price"><div class="c">
+<h2>Прейскурант медицинских услуг (Приказ МЗ № 804н)</h2><p class="sub">Живой поиск по коду номенклатуры или названию услуги</p>
+<input type="text" id="pinp" class="sinp" placeholder="Поиск услуги или кода (например, A11.12)..." oninput="flt()">
+<div class="tw"><table id="ptbl">
+<thead><tr><th>Код (804н)</th><th>Наименование услуги</th><th>Условия</th><th>Цена</th></tr></thead>
+<tbody>
+<tr><td>B01.035.003</td><td>Приём (осмотр, консультация) врача-психиатра-нарколога первичный</td><td>Амбулаторно / на дому</td><td><strong>4 000 ₽</strong></td></tr>
+<tr><td>A11.12.003</td><td>Внутривенное введение препаратов (детоксикация «Пейте томатный сок»)</td><td>На дому / стационар</td><td><strong>6 900 ₽</strong></td></tr>
+<tr><td>B01.035.004</td><td>Купирование алкогольного делирия (протокол «Замуровали, демоны!»)</td><td>Круглосуточный стационар</td><td><strong>11 500 ₽</strong></td></tr>
+<tr><td>A13.29.010</td><td>Противорецидивная терапия / кодирование («Царская трезвость»)</td><td>Амбулаторно</td><td><strong>8 500 ₽</strong></td></tr>
+<tr><td>B01.070.009</td><td>Консультация психолога-аддиктолога для семьи («Ульяна Андреевна»)</td><td>Амбулаторно</td><td><strong>4 500 ₽</strong></td></tr>
+</tbody>
+</table></div>
+</div></section>
+<section id="branches" style="background:var(--s);border-top:1px solid var(--b);"><div class="c">
+<h2>Наши филиалы (места осуществления медицинской деятельности)</h2><p class="sub">Круглосуточный приём и выездные бригады по Москве</p>
+<div class="grid">
+<div class="card"><div><div class="tag">Филиал № 1 • Круглосуточный стационар</div><h3>Отделение «На Новокузнецкой»</h3><p>115184, г. Москва, ул. Новокузнецкая, д. 13, стр. 1 (м. Новокузнецкая)</p></div><div class="price">Тел.: +7 (495) 362-19-73 (доб. 1)</div></div>
+<div class="card"><div><div class="tag">Филиал № 2 • Дневной стационар</div><h3>Отделение «Палаты на Водном»</h3><p>125212, г. Москва, Кронштадтский бульвар, д. 7 (м. Водный стадион)</p></div><div class="price">Тел.: +7 (495) 362-19-73 (доб. 2)</div></div>
+</div>
+</div></section>
+<section id="law"><div class="c">
+<h2>Сведения о медицинской организации (ПП РФ № 736, Приказы № 118н и № 1034н)</h2><p class="sub">Обязательная нормативная информация для потребителей и надзорных органов</p>
+<div class="tw"><table><tbody>
+<tr><th style="width:35%;">Наименование и ОГРН / ИНН</th><td>ООО «Наркологическая клиника „И вас вылечат“» (ОГРН 1227700197362, ИНН 7705197301, КПП 770501001). Юр. адрес: 115184, г. Москва, ул. Новокузнецкая, д. 13, стр. 1.</td></tr>
+<tr><th>Лицензия на мед. деятельность</th><td>№ Л041-01137-77/00197301 от 17.09.2022 г. (срок действия: бессрочно, выд. Департаментом здравоохранения г. Москвы). Виды работ (услуг): <em>психиатрия-наркология, психиатрия, психотерапия, медицинская психология, сестринское дело</em>.</td></tr>
+<tr><th>Врачи и аккредитация (п. 17)</th><td>Главврач Бунша И.В. (Первый МГМУ им. Сеченова, аккредитация № 7724 031894512 до 28.03.2029). Зав. отделением Милославский Ж.А. (РНИМУ им. Пирогова, аккредитация № 7725 032110984 до 15.02.2030). Психолог Бунша У.А. (МГМСУ, аккредитация № 7723 030987123 до 11.11.2028).</td></tr>
+<tr><th>ОМС и анонимность (327н)</th><td>В программе госгарантий (ОМС) не участвует. Помощь оказывается анонимно на платной основе по Приказу МЗ № 327н.</td></tr>
+<tr><th>Защита данных (152-ФЗ и 118н)</th><td>Реестр РКН № 77-22-019730. Данные хранятся и обрабатываются исключительно на серверах в РФ (ч. 5 ст. 18 152-ФЗ), применяется криптографическое шифрование TLS 1.3 и СКЗИ. Трансграничная передача данных запрещена.</td></tr>
+<tr><th>Надзорные органы</th><td>ДЗМ (Оружейный пер., 43; +7 495 777-77-77), ТО Росздравнадзора (ул. Вучетича, 12А; +7 495 611-47-74), Роспотребнадзор (Графский пер., 4/9; +7 495 687-40-35).</td></tr>
+</tbody></table></div>
+</div></section>
+<footer><div class="c">
+<div class="fg">
+<div><h4>Реквизиты организации</h4><p>ООО «Наркологическая клиника „И вас вылечат“»</p><p>ИНН 7705197301 / КПП 770501001</p><p>ОГРН 1227700197362</p><p>Юр. адрес: 115184, г. Москва, ул. Новокузнецкая, д. 13, стр. 1</p></div>
+<div><h4>Лицензия и политика ПДн</h4><p>Мед. лицензия № Л041-01137-77/00197301, дата выдачи: 17.09.2022 г., срок окончания: бессрочно (выд. ДЗМ)</p><a href="#" onclick="openM('polM');return false;">Политика обработки ПДн (ст. 18.1 ФЗ № 152-ФЗ)</a><a href="#" onclick="openM('conM');return false;">Согласие на обработку ПДн (ст. 9 ФЗ № 152-ФЗ)</a></div>
+<div><h4>Контакты и соцсети</h4><p>Тел.: +7 (495) 362-19-73 (24/7)</p><p>E-mail: priem@ivasvylechat.ru</p><a href="https://t.me" target="_blank">Telegram-канал клиники</a><a href="https://vk.com" target="_blank">Группа ВКонтакте</a></div>
+</div>
+<p>© 2022–2026 ООО «Наркологическая клиника „И вас вылечат“». Все права защищены. <strong>ИМЕЮТСЯ ПРОТИВОПОКАЗАНИЯ. НЕОБХОДИМА КОНСУЛЬТАЦИЯ СПЕЦИАЛИСТА (ст. 24 ФЗ № 38-ФЗ).</strong></p>
+</div></footer>
+<div id="cb" class="cb"><span>Мы используем cookie для работы сайта на серверах в РФ в соответствии с ФЗ № 152-ФЗ.</span><button type="button" class="btn" style="padding:5px 14px;" onclick="document.getElementById('cb').style.display='none'">Принять</button></div>
+<div class="cw"><button type="button" class="btn" onclick="openM('chatM')">💬 Онлайн-чат</button></div>
+<div id="bookM" class="modal"><div class="mc"><h3>Запись на приём / Вызов бригады</h3><form onsubmit="subB(event)"><div class="fgp" style="margin-top:10px;"><label>Имя или псевдоним *</label><input type="text" required placeholder="Иван Васильевич"></div><div class="fgp"><label>Телефон *</label><input type="tel" required placeholder="+7 (999) 362-19-73"></div><div class="fgp"><label>Программа</label><select><option>Курс «Пейте томатный сок» (6 900 ₽)</option><option>Протокол «Замуровали, демоны!» (11 500 ₽)</option><option>Кодирование «Царская трезвость» (8 500 ₽)</option></select></div><div style="display:flex;gap:8px;margin:12px 0;font-size:.82em;"><input type="checkbox" required><label>Даю согласие на обработку персональных данных в соответствии с ФЗ № 152-ФЗ и <a href="#" onclick="openM('polM');return false;">Политикой конфиденциальности</a>.</label></div><div style="display:flex;gap:8px;justify-content:flex-end;"><button type="button" class="btn bo" onclick="closeM('bookM')">Отмена</button><button type="submit" class="btn">Отправить</button></div></form></div></div>
+<div id="chatM" class="modal"><div class="mc"><h3>Онлайн-чат с дежурным наркологом</h3><div class="chist" id="chist"><div class="msg bot">Здравствуйте! Дежурный нарколог Милославский Ж.А. на связи. Опишите состояние — подскажу по капельнице или выезду.</div></div><form onsubmit="subC(event)" style="display:flex;gap:8px;"><input type="text" id="cinp" required placeholder="Напишите сообщение..." style="flex:1;padding:9px;border:1px solid var(--b);border-radius:8px;"><button type="submit" class="btn">➤</button></form><div style="margin-top:10px;text-align:right;"><button type="button" class="btn bo" style="padding:5px 12px;font-size:.85em;" onclick="closeM('chatM')">Закрыть</button></div></div></div>
+<div id="polM" class="modal"><div class="mc"><h3>Политика обработки ПДн (152-ФЗ и Приказ № 118н)</h3><p style="margin:12px 0;font-size:.9em;">Оператор ООО «Клиника И вас вылечат» (ИНН 7705197301) хранит и обрабатывает ПДн граждан РФ исключительно на серверах в РФ (ч. 5 ст. 18 152-ФЗ) с применением средств криптографического шифрования TLS 1.3. Передача данных за пределы РФ не осуществляется.</p><button type="button" class="btn" onclick="closeM('polM')">Закрыть</button></div></div>
+<div id="conM" class="modal"><div class="mc"><h3>Согласие на обработку ПДн (ст. 9 152-ФЗ)</h3><p style="margin:12px 0;font-size:.9em;">Субъект ПДн даёт согласие ООО «Клиника И вас вылечат» на обработку контактных данных для оказания анонимных медицинских услуг.</p><button type="button" class="btn" onclick="closeM('conM')">Понятно</button></div></div>
+<script>
+function toast(t){var e=document.getElementById('toast');e.textContent=t;e.style.display='block';setTimeout(function(){e.style.display='none'},3500)}
+function openM(id){document.getElementById(id).classList.add('active')}
+function closeM(id){document.getElementById(id).classList.remove('active')}
+function upd(){
+var w=+document.getElementById('wr').value,d=+document.getElementById('dr').value,t=+document.getElementById('tr').value;
+document.getElementById('wv').textContent=w+' кг';document.getElementById('dv').textContent=d+' мл';document.getElementById('tv').textContent=t+' ч';
+var p=Math.max(0,((d*0.4*0.79)/(w*0.68))-(t*0.15));
+document.getElementById('po').textContent=p.toFixed(2)+' ‰';
+document.getElementById('so').textContent=p>0?'Естественное выведение: ~'+Math.ceil(p/0.15)+' ч.':'Этанол практически выведен.';
+document.getElementById('ro').textContent=p>2.2?'Рекомендация: Стационар «Замуровали, демоны!» (11 500 ₽).':(p>0.5?'Рекомендация: Детоксикация «Пейте томатный сок» (6 900 ₽).':'Рекомендация: Обильное питьё или консультация.')
+}
+function flt(){
+var q=document.getElementById('pinp').value.toLowerCase();
+document.querySelectorAll('#ptbl tbody tr').forEach(function(r){r.style.display=r.textContent.toLowerCase().includes(q)?'':'none'})
+}
+function subB(e){e.preventDefault();closeM('bookM');toast('Заявка принята анонимно! Данные зашифрованы (152-ФЗ и 118н).')}
+function subC(e){
+e.preventDefault();var i=document.getElementById('cinp'),h=document.getElementById('chist'),v=i.value.trim();if(!v)return;
+h.innerHTML+='<div class="msg usr">'+v.replace(/</g,'&lt;')+'</div>';i.value='';h.scrollTop=h.scrollHeight;
+setTimeout(function(){h.innerHTML+='<div class="msg bot">Принято! Бригада детоксикации по Москве выезжает за 35 минут анонимно. Оформите вызов через кнопку вверху.</div>';h.scrollTop=h.scrollHeight},800)
+}
+upd();
+</script>
+</body>
+</html>
