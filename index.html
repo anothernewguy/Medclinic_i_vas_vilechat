@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ООО «Клиника ментального здоровья „И вас вылечат“» — Официальный сайт</title>
+  <title>ООО «Клиника ментального здоровья „И вас вылечат“»</title>
   <style>
     :root {
       --primary: #1d4ed8;
@@ -16,8 +16,6 @@
       --border: #cbd5e1;
       --font-size-base: 16px;
     }
-
-    /* Режим для слабовидящих (ГОСТ Р 52872-2019) */
     body.accessible-mode {
       --primary: #000000;
       --primary-dark: #222222;
@@ -31,13 +29,7 @@
       letter-spacing: 0.05em;
       line-height: 1.8;
     }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
+    * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       font-size: var(--font-size-base);
@@ -45,659 +37,114 @@
       color: var(--text);
       background-color: var(--bg);
     }
-
-    .container {
-      max-width: 1180px;
-      margin: 0 auto;
-      padding: 0 20px;
-    }
-
-    /* Верхняя панель */
-    .top-bar {
-      background: #eff6ff;
-      border-bottom: 1px solid var(--border);
-      padding: 8px 0;
-      font-size: 0.88em;
-    }
-
-    body.accessible-mode .top-bar {
-      background: #ffffff;
-      border-bottom: 2px solid #000;
-    }
-
-    .top-bar-inner {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
-
-    .btn-vision {
-      background: var(--surface);
-      border: 1px solid var(--text);
-      color: var(--text);
-      padding: 5px 12px;
-      border-radius: 6px;
-      cursor: pointer;
-      font-weight: 600;
-      font-size: 0.9em;
-    }
-
-    /* Шапка (Чердак) */
-    header {
-      background: var(--surface);
-      border-bottom: 2px solid var(--border);
-      position: sticky;
-      top: 0;
-      z-index: 100;
-    }
-
-    .header-main {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 14px 0;
-      flex-wrap: wrap;
-      gap: 14px;
-    }
-
-    .logo {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      text-decoration: none;
-      color: var(--text);
-    }
-
-    .logo-icon {
-      width: 46px;
-      height: 46px;
-      background: linear-gradient(135deg, var(--primary), var(--accent));
-      color: #fff;
-      border-radius: 10px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-weight: 800;
-      font-size: 22px;
-    }
-
-    body.accessible-mode .logo-icon {
-      background: #000;
-    }
-
-    .logo-text strong {
-      display: block;
-      font-size: 1.2em;
-      line-height: 1.2;
-    }
-
-    .logo-text span {
-      font-size: 0.82em;
-      color: var(--muted);
-    }
-
-    nav {
-      display: flex;
-      gap: 18px;
-      flex-wrap: wrap;
-    }
-
-    nav a {
-      text-decoration: none;
-      color: var(--text);
-      font-weight: 500;
-      font-size: 0.95em;
-    }
-
-    nav a:hover {
-      color: var(--primary);
-      text-decoration: underline;
-    }
-
-    .header-actions {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .btn {
-      background: var(--primary);
-      color: #fff;
-      border: none;
-      padding: 10px 18px;
-      border-radius: 8px;
-      font-size: 0.95em;
-      font-weight: 600;
-      cursor: pointer;
-      text-decoration: none;
-      display: inline-block;
-    }
-
-    .btn:hover {
-      background: var(--primary-dark);
-    }
-
-    .btn-outline {
-      background: transparent;
-      color: var(--primary);
-      border: 2px solid var(--primary);
-    }
-
-    /* Главный экран */
-    .hero {
-      padding: 50px 0;
-      background: var(--surface);
-      border-bottom: 1px solid var(--border);
-    }
-
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1.2fr 0.8fr;
-      gap: 36px;
-      align-items: center;
-    }
-
-    .badge {
-      display: inline-block;
-      background: #dbeafe;
-      color: #1e40af;
-      padding: 4px 12px;
-      border-radius: 999px;
-      font-size: 0.82em;
-      font-weight: 600;
-      margin-bottom: 12px;
-    }
-
-    body.accessible-mode .badge {
-      background: #fff;
-      color: #000;
-      border: 1px solid #000;
-    }
-
-    .hero h1 {
-      font-size: 2.1em;
-      line-height: 1.2;
-      margin-bottom: 14px;
-    }
-
-    .hero p {
-      color: var(--muted);
-      margin-bottom: 22px;
-      font-size: 1.05em;
-    }
-
-    .hero-card {
-      background: var(--bg);
-      border: 2px solid var(--border);
-      border-radius: 14px;
-      padding: 22px;
-      font-size: 0.92em;
-    }
-
-    section {
-      padding: 48px 0;
-    }
-
-    h2 {
-      font-size: 1.75em;
-      margin-bottom: 10px;
-    }
-
-    .section-sub {
-      color: var(--muted);
-      margin-bottom: 24px;
-    }
-
-    .cards-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
-      gap: 20px;
-    }
-
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 22px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-    }
-
-    body.accessible-mode .card {
-      border: 2px solid #000;
-    }
-
-    .card-tag {
-      font-size: 0.78em;
-      font-weight: 700;
-      text-transform: uppercase;
-      color: var(--accent);
-      margin-bottom: 6px;
-    }
-
-    .card h3 {
-      margin-bottom: 8px;
-      font-size: 1.2em;
-    }
-
-    .price {
-      font-weight: 700;
-      color: var(--primary);
-      margin-top: 14px;
-      font-size: 1.1em;
-    }
-
-    /* Юридические таблицы (ПП РФ № 736 и Приказ № 118н) */
-    .table-wrap {
-      overflow-x: auto;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      margin-bottom: 24px;
-    }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      text-align: left;
-      font-size: 0.92em;
-    }
-
-    th, td {
-      padding: 12px 16px;
-      border-bottom: 1px solid var(--border);
-    }
-
-    th {
-      background: #f1f5f9;
-      font-weight: 700;
-    }
-
-    body.accessible-mode th {
-      background: #fff;
-      border-bottom: 2px solid #000;
-    }
-
-    /* Тест */
-    .quiz-box {
-      background: var(--surface);
-      border: 2px solid var(--primary);
-      border-radius: 14px;
-      padding: 26px;
-    }
-
-    .quiz-options {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 12px;
-      margin-top: 14px;
-    }
-
-    .quiz-btn {
-      background: var(--bg);
-      border: 1px solid var(--border);
-      padding: 14px;
-      border-radius: 8px;
-      text-align: left;
-      cursor: pointer;
-      font-size: 0.95em;
-      color: var(--text);
-      font-weight: 500;
-    }
-
-    .quiz-result {
-      margin-top: 16px;
-      padding: 14px;
-      background: #eff6ff;
-      border-radius: 8px;
-      display: none;
-    }
-
-    /* Футер (Подвал) */
-    footer {
-      background: #0f172a;
-      color: #f8fafc;
-      padding: 50px 0 90px;
-      margin-top: 40px;
-    }
-
-    body.accessible-mode footer {
-      background: #ffffff;
-      color: #000000;
-      border-top: 3px solid #000000;
-    }
-
-    .footer-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 28px;
-      margin-bottom: 28px;
-    }
-
-    footer h4 {
-      margin-bottom: 12px;
-      font-size: 1.05em;
-      border-bottom: 1px solid #334155;
-      padding-bottom: 6px;
-    }
-
-    footer p, footer a {
-      color: #cbd5e1;
-      font-size: 0.88em;
-      display: block;
-      margin-bottom: 8px;
-      text-decoration: none;
-    }
-
-    body.accessible-mode footer p,
-    body.accessible-mode footer a {
-      color: #000000;
-    }
-
-    footer a:hover {
-      text-decoration: underline;
-    }
-
-    .footer-bottom {
-      border-top: 1px solid #334155;
-      padding-top: 20px;
-      font-size: 0.84em;
-      color: #94a3b8;
-    }
-
-    /* Cookie-баннер (152-ФЗ) */
-    .cookie-banner {
-      position: fixed;
-      bottom: 0;
-      left: 0;
-      right: 0;
-      background: #1e293b;
-      color: #fff;
-      padding: 14px 20px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 12px;
-      z-index: 180;
-      font-size: 0.85em;
-    }
-
-    /* Модальные окна и чат */
-    .modal {
-      display: none;
-      position: fixed;
-      inset: 0;
-      background: rgba(15, 23, 42, 0.7);
-      align-items: center;
-      justify-content: center;
-      padding: 20px;
-      z-index: 250;
-    }
-
-    .modal.active {
-      display: flex;
-    }
-
-    .modal-content {
-      background: var(--surface);
-      color: var(--text);
-      padding: 26px;
-      border-radius: 12px;
-      max-width: 540px;
-      width: 100%;
-      max-height: 90vh;
-      overflow-y: auto;
-      border: 2px solid var(--border);
-    }
-
-    .form-group {
-      margin-bottom: 12px;
-    }
-
-    .form-group label {
-      display: block;
-      margin-bottom: 5px;
-      font-weight: 500;
-      font-size: 0.92em;
-    }
-
-    .form-group input, .form-group select {
-      width: 100%;
-      padding: 9px;
-      border: 1px solid var(--border);
-      border-radius: 6px;
-      font-size: 0.95em;
-    }
-
-    .checkbox-group {
-      display: flex;
-      gap: 10px;
-      align-items: flex-start;
-      font-size: 0.82em;
-      margin: 14px 0;
-    }
-
-    .checkbox-group input {
-      width: auto;
-      margin-top: 3px;
-    }
-
-    .chat-widget {
-      position: fixed;
-      bottom: 68px;
-      right: 20px;
-      z-index: 150;
-    }
-
-    @media (max-width: 768px) {
-      .hero-grid {
-        grid-template-columns: 1fr;
-      }
-    }
+    .container { max-width: 1180px; margin: 0 auto; padding: 0 20px; }
+    .top-bar { background: #eff6ff; border-bottom: 1px solid var(--border); padding: 8px 0; font-size: 0.88em; }
+    body.accessible-mode .top-bar { background: #fff; border-bottom: 2px solid #000; }
+    .top-bar-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+    .btn-vision { background: var(--surface); border: 1px solid var(--text); color: var(--text); padding: 5px 12px; border-radius: 6px; cursor: pointer; font-weight: 600; font-size: 0.9em; }
+    header { background: var(--surface); border-bottom: 2px solid var(--border); position: sticky; top: 0; z-index: 100; }
+    .header-main { display: flex; justify-content: space-between; align-items: center; padding: 14px 0; flex-wrap: wrap; gap: 14px; }
+    .logo { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--text); }
+    .logo-icon { width: 46px; height: 46px; background: linear-gradient(135deg, var(--primary), var(--accent)); color: #fff; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 22px; }
+    body.accessible-mode .logo-icon { background: #000; }
+    .logo-text strong { display: block; font-size: 1.2em; line-height: 1.2; }
+    .logo-text span { font-size: 0.82em; color: var(--muted); }
+    nav { display: flex; gap: 18px; flex-wrap: wrap; }
+    nav a { text-decoration: none; color: var(--text); font-weight: 500; font-size: 0.95em; }
+    nav a:hover { color: var(--primary); text-decoration: underline; }
+    .header-actions { display: flex; align-items: center; gap: 10px; }
+    .btn { background: var(--primary); color: #fff; border: none; padding: 10px 18px; border-radius: 8px; font-size: 0.95em; font-weight: 600; cursor: pointer; text-decoration: none; display: inline-block; }
+    .btn:hover { background: var(--primary-dark); }
+    .btn-outline { background: transparent; color: var(--primary); border: 2px solid var(--primary); }
+    .hero { padding: 50px 0; background: var(--surface); border-bottom: 1px solid var(--border); }
+    .hero-grid { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 36px; align-items: center; }
+    .badge { display: inline-block; background: #dbeafe; color: #1e40af; padding: 4px 12px; border-radius: 999px; font-size: 0.82em; font-weight: 600; margin-bottom: 12px; }
+    body.accessible-mode .badge { background: #fff; color: #000; border: 1px solid #000; }
+    .hero h1 { font-size: 2.1em; line-height: 1.2; margin-bottom: 14px; }
+    .hero p { color: var(--muted); margin-bottom: 22px; font-size: 1.05em; }
+    .hero-card { background: var(--bg); border: 2px solid var(--border); border-radius: 14px; padding: 22px; font-size: 0.92em; }
+    section { padding: 48px 0; }
+    h2 { font-size: 1.75em; margin-bottom: 10px; }
+    .section-sub { color: var(--muted); margin-bottom: 24px; }
+    .cards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 20px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 22px; display: flex; flex-direction: column; justify-content: space-between; }
+    body.accessible-mode .card { border: 2px solid #000; }
+    .card-tag { font-size: 0.78em; font-weight: 700; text-transform: uppercase; color: var(--accent); margin-bottom: 6px; }
+    .card h3 { margin-bottom: 8px; font-size: 1.2em; }
+    .price { font-weight: 700; color: var(--primary); margin-top: 14px; font-size: 1.1em; }
+    .table-wrap { overflow-x: auto; background: var(--surface); border: 1px solid var(--border); border-radius: 10px; margin-bottom: 24px; }
+    table { width: 100%; border-collapse: collapse; text-align: left; font-size: 0.92em; }
+    th, td { padding: 12px 16px; border-bottom: 1px solid var(--border); }
+    th { background: #f1f5f9; font-weight: 700; }
+    body.accessible-mode th { background: #fff; border-bottom: 2px solid #000; }
+    .quiz-box { background: var(--surface); border: 2px solid var(--primary); border-radius: 14px; padding: 26px; }
+    .quiz-options { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-top: 14px; }
+    .quiz-btn { background: var(--bg); border: 1px solid var(--border); padding: 14px; border-radius: 8px; text-align: left; cursor: pointer; font-size: 0.95em; color: var(--text); font-weight: 500; }
+    .quiz-result { margin-top: 16px; padding: 14px; background: #eff6ff; border-radius: 8px; display: none; }
+    footer { background: #0f172a; color: #f8fafc; padding: 50px 0 90px; margin-top: 40px; }
+    body.accessible-mode footer { background: #fff; color: #000; border-top: 3px solid #000; }
+    .footer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 28px; margin-bottom: 28px; }
+    footer h4 { margin-bottom: 12px; font-size: 1.05em; border-bottom: 1px solid #334155; padding-bottom: 6px; }
+    footer p, footer a { color: #cbd5e1; font-size: 0.88em; display: block; margin-bottom: 8px; text-decoration: none; }
+    body.accessible-mode footer p, body.accessible-mode footer a { color: #000; }
+    footer a:hover { text-decoration: underline; }
+    .footer-bottom { border-top: 1px solid #334155; padding-top: 20px; font-size: 0.84em; color: #94a3b8; }
+    .cookie-banner { position: fixed; bottom: 0; left: 0; right: 0; background: #1e293b; color: #fff; padding: 14px 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; z-index: 180; font-size: 0.85em; }
+    .modal { display: none; position: fixed; inset: 0; background: rgba(15, 23, 42, 0.7); align-items: center; justify-content: center; padding: 20px; z-index: 250; }
+    .modal.active { display: flex; }
+    .modal-content { background: var(--surface); color: var(--text); padding: 26px; border-radius: 12px; max-width: 540px; width: 100%; max-height: 90vh; overflow-y: auto; border: 2px solid var(--border); }
+    .form-group { margin-bottom: 12px; }
+    .form-group label { display: block; margin-bottom: 5px; font-weight: 500; font-size: 0.92em; }
+    .form-group input, .form-group select { width: 100%; padding: 9px; border: 1px solid var(--border); border-radius: 6px; font-size: 0.95em; }
+    .checkbox-group { display: flex; gap: 10px; align-items: flex-start; font-size: 0.82em; margin: 14px 0; }
+    .checkbox-group input { width: auto; margin-top: 3px; }
+    .chat-widget { position: fixed; bottom: 68px; right: 20px; z-index: 150; }
+    @media (max-width: 768px) { .hero-grid { grid-template-columns: 1fr; } }
   </style>
 </head>
 <body>
-
-Используйте код с осторожностью.
-📍 Филиалы (2 отделения в Москве)
-📞 +7 (495) 362-19-73 (доб. 3-62)
-
-👁 Версия для слабовидящих (ГОСТ Р 52872-2019)
-
-Ψ
-
-«И вас вылечат»
-ООО «Клиника ментального здоровья „И вас вылечат“»
-
-Услуги и цены
-Медперсонал
-Сведения о МО (ПП № 736)
-Филиалы
-Онлайн-чат
-Запись на приём
-
-
-Лицензированная медицинская организация • Приказ МЗ № 118н
-«И тебя вылечат... И меня вылечат... И вас вылечат!»
-Амбулаторная психотерапевтическая и психиатрическая помощь в соответствии с клиническими рекомендациями Минздрава РФ. Строгое соблюдение врачебной тайны (ст. 13 ФЗ № 323-ФЗ).
-Записаться на приём
-Реестр лицензий и реквизиты
-
-Выписка из реестра лицензий (ЕГИСЗ)
-Регистрационный номер: Л041-01137-77/00197301
-Дата предоставления: 17.09.2022 г. (срок действия: бессрочно)
-Лицензирующий орган: Департамент здравоохранения города Москвы (ДЗМ)
-Виды работ (услуг): при оказании первичной специализированной медико-санитарной помощи в амбулаторных условиях по: психиатрии, психотерапии, медицинской психологии.
-Прейскурант платных медицинских услуг
-Наименования услуг приведены в соответствии с Номенклатурой медицинских услуг (Приказ Минздрава России № 804н)
-
-Код по номенклатуре	Наименование медицинской услуги / Программы	Длительность	Стоимость (₽)
-B01.035.001
-	Приём (осмотр, консультация) врача-психиатра первичный	55 мин	5 500 ₽
-B01.036.001
-	Приём (осмотр, консультация) врача-психотерапевта первичный (Программа «Царское спокойствие» при тревожных расстройствах)	55 мин	4 500 ₽
-A13.29.008
-	Индивидуальная психотерапия (Курс «Машина времени» при синдроме эмоционального выгорания)	60 мин	5 000 ₽
-A13.29.008.001
-	Когнитивно-поведенческая психотерапия (Протокол «Куртка замшевая... три» при ОКР)	55 мин	4 800 ₽
-B01.070.009
-	Приём (тестирование, консультация) медицинского психолога первичный	60 мин	4 200 ₽
-
-• Сроки ожидания предоставления платных медицинских услуг: при плановом обращении — не более 3 рабочих дней с момента записи; при острых состояниях — в день обращения.
-Скрининг-оценка психоэмоционального состояния
-Не является медицинской диагностикой (ознакомительный сервис). Выберите утверждение, наиболее близкое вам:
-«Оставь меня, старушка, я в печали...»
-«Меня терзают смутные сомнения!»
-«Замуровали, демоны!» (высокая раздражительность)
-
-
-
-Сведения о медицинских работниках
-Информация об образовании, квалификации и аккредитации специалистов (в соответствии с п. 17 ПП РФ № 736)
-Главный врач • Врач-психиатр, психотерапевт
-Бунша Иван Васильевич
-Образование: Первый МГМУ им. И.М. Сеченова, диплом по специальности «Лечебное дело» (2008 г.), ординатура по «Психиатрии» (2010 г.).
-Аккредитация: № 7724 031894512 от 28.03.2024, действительна до 28.03.2029.
-График: Пн, Ср, Пт (09:00–17:00)
-Медицинский психолог • КПТ-терапевт
-Шпак Антон Семёнович
-Образование: МГУ им. М.В. Ломоносова, диплом по специальности «Клиническая психология» (2015 г.).
-Аккредитация: № 7725 032110984 от 15.02.2025, действительна до 15.02.2030.
-График: Вт, Чт, Сб (10:00–19:00)
-Врач-психотерапевт • Сомнолог
-Тимофеева Зинаида Михайловна
-Образование: РНИМУ им. Н.И. Пирогова, диплом по специальности «Лечебное дело» (2016 г.), проф. переподготовка «Психотерапия» (2018 г.).
-Аккредитация: № 7723 030987123 от 11.11.2023, действительна до 11.11.2028.
-График: Пн, Чт, Вс (09:00–18:00)
-
-
-Сведения о медицинской организации (ПП РФ № 736 и Приказ № 118н)
-Обязательная информация для потребителей медицинских услуг и контролирующих органов
-
-Полное и сокращённое наименование
-	Общество с ограниченной ответственностью «Клиника ментального здоровья „И вас вылечат“» (ООО «Клиника И вас вылечат»)
-Дата государственной регистрации и ОГРН / ИНН / КПП
-	Зарегистрировано 12.04.2022 Межрайонной ИФНС России № 46 по г. Москве. ОГРН 1227700197362, ИНН 7705197301, КПП 770501001.
-Учредители организации
-	Милославский Жорж Александрович (доля 50%), Бунша Иван Васильевич (доля 50%).
-Адрес места нахождения (юридический адрес)
-	115184, г. Москва, вн.тер.г. муниципальный округ Замоскворечье, ул. Новокузнецкая, д. 13, стр. 1.
-График приёма граждан руководителем
-	Главный врач Бунша И.В.: каждый вторник с 14:00 до 17:00 по предварительной записи через регистратуру или e-mail: priem@ivasvylechat.ru.
-Участие в программе госгарантий (ОМС)
-	ООО «Клиника И вас вылечат» не участвует в реализации Программы государственных гарантий бесплатного оказания гражданам медицинской помощи и территориальной программы ОМС. Медицинские услуги оказываются исключительно на платной основе.
-Защита персональных данных (152-ФЗ и Приказ № 118н)
-	Оператор включён в Реестр операторов персональных данных Роскомнадзора (рег. № 77-22-019730). Базы данных граждан РФ локализованы на серверах на территории РФ (ч. 5 ст. 18 152-ФЗ). Применяются сертифицированные ФСТЭК/ФСБ средства криптографической защиты информации (СКЗИ) и протокол TLS 1.3. Трансграничная передача данных не осуществляется.
-Адреса и телефоны контролирующих органов
-	127006, г. Москва, Оружейный пер., д. 43; тел. +7 (495) 777-77-77.
-127206, г. Москва, ул. Вучетича, д. 12А; тел. +7 (495) 611-47-74.
-129626, г. Москва, Графский пер., д. 4/9; тел. +7 (495) 687-40-35.
-
-Адреса мест осуществления медицинской деятельности (филиалы)
-
-
-Отделение № 1 «На Новокузнецкой»
-115184, г. Москва, ул. Новокузнецкая, д. 13, стр. 1 (м. Новокузнецкая / Павелецкая)
-Режим работы: Пн–Вс 08:00–22:00
-Телефон регистратуры: +7 (495) 362-19-73 (доб. 1)
-Отделение № 2 «Палаты на Водном»
-125212, г. Москва, Кронштадтский бульвар, д. 7 (м. Водный стадион)
-Режим работы: Пн–Вс 09:00–21:00
-Телефон регистратуры: +7 (495) 362-19-73 (доб. 2)
-Реквизиты организации
-ООО «Клиника И вас вылечат»
-ИНН: 7705197301 / КПП: 770501001
-ОГРН: 1227700197362
-Юр. адрес: 115184, г. Москва, ул. Новокузнецкая, д. 13, стр. 1
-Лицензия и нормативные акты
-Лицензия № Л041-01137-77/00197301 от 17.09.2022 (бессрочно, выд. ДЗМ)
-Политика обработки ПДн (ст. 18.1 ФЗ № 152-ФЗ)
-Форма согласия на обработку ПДн (ст. 9 ФЗ № 152-ФЗ)
-Сведения по ПП РФ № 736 и Приказу МЗ № 118н
-Контакты и официальные соцсети
-Тел.: +7 (495) 362-19-73
-E-mail: priem@ivasvylechat.ru
-Официальный канал в Telegram
-Официальное сообщество ВКонтакте
-
-© 2022–2026 ООО «Клиника ментального здоровья „И вас вылечат“». Все права защищены.
-ВНИМАНИЕ: ИМЕЮТСЯ ПРОТИВОПОКАЗАНИЯ. НЕОБХОДИМА КОНСУЛЬТАЦИЯ СПЕЦИАЛИСТА (ст. 24 ФЗ № 38-ФЗ «О рекламе»).
-Мы используем файлы cookie для корректной работы сайта и сбора обезличенной статистики на серверах в РФ в соответствии с ФЗ № 152-ФЗ.
-Принять и закрыть
-💬 Онлайн-чат
-Запись на приём
-
-Фамилия, Имя, Отчество пациента *
-Контактный телефон *
-Медицинская услуга
-B01.036.001 — Приём психотерапевта («Царское спокойствие»)
-A13.29.008 — Психотерапия («Машина времени»)
-A13.29.008.001 — КПТ-терапия («Куртка замшевая... три»)
-B01.035.001 — Приём главного врача-психиатра
-
-
-
-Я ознакомлен с Политикой обработки ПДн и даю конкретное, предметное, информированное Согласие на обработку персональных данных (ст. 9 ФЗ № 152-ФЗ).
-Отмена
-Отправить заявку
-
-
-
-Онлайн-чат с дежурным администратором
-Обращения регистрируются в журнале учёта в соответствии с Приказом Минздрава № 118н.
-Текст обращения *
-Даю согласие на обработку персональных данных (ст. 9 ФЗ № 152-ФЗ).
-Закрыть
-Отправить
-
-
-
-Политика в отношении обработки персональных данных
-1. Настоящая Политика разработана во исполнение требований п. 2 ч. 1 ст. 18.1 Федерального закона от 27.07.2006 № 152-ФЗ «О персональных данных» и Приказа Минздрава РФ № 118н.
-
-2. Оператор: ООО «Клиника И вас вылечат» (ИНН 7705197301, ОГРН 1227700197362).
-
-3. Запись, систематизация, накопление, хранение, уточнение и извлечение персональных данных граждан Российской Федерации осуществляются с использованием баз данных, находящихся на территории Российской Федерации (ч. 5 ст. 18 ФЗ № 152-ФЗ).
-
-4. При передаче сведений применяются средства криптографической защиты информации (шифрование по ГОСТ / TLS 1.3), исключающие несанкционированный доступ третьих лиц.
-Закрыть
-
-Согласие на обработку персональных данных
-Настоящим субъект персональных данных свободно, своей волей и в своём интересе даёт согласие ООО «Клиника И вас вылечат» (115184, г. Москва, ул. Новокузнецкая, д. 13, стр. 1) на обработку своих персональных данных (ФИО, контактный телефон, сведения об обращении) в целях записи на приём и оказания медицинских услуг.
-
-
-Согласие действует до момента достижения целей обработки либо до его отзыва путём направления письменного заявления по адресу Оператора.
-Понятно
-
-function toggleVision() {
-document.body.classList.toggle('accessible-mode');
-}
-function openModal(id) {
-document.getElementById(id).classList.add('active');
-}
-function closeModal(id) {
-document.getElementById(id).classList.remove('active');
-}
-function acceptCookies() {
-document.getElementById('cookieBanner').style.display = 'none';
-}
-function submitForm(e, modalId) {
-e.preventDefault();
-alert('Обращение принято. Данные зашифрованы и переданы на сервер в РФ в соответствии с ФЗ № 152-ФЗ и Приказом Минздрава № 118н.');
-closeModal(modalId);
-}
-function showQuizResult(option) {
-const box = document.getElementById('quizResult');
-const texts = {
-1: 'Рекомендация: Признаки астенического синдрома и эмоционального истощения. Рекомендуется консультация врача-психотерапевта по программе «Машина времени» (код A13.29.008).',
-2: 'Рекомендация: Признаки повышенного уровня тревожности. Рекомендуется консультация по программе «Царское спокойствие» (код B01.036.001).',
-3: 'Рекомендация: Выраженное психоэмоциональное напряжение. Рекомендуется первичная консультация врача-психиатра (код B01.035.001).'
-};
-box.innerHTML = texts[option] + '
-Записаться на приём';
-box.style.display = 'block';
-}
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div>
+        <a href="#branches" style="color: inherit; margin-right: 16px;">📍 Филиалы (2 отделения в Москве)</a>
+        <span>📞 +7 (495) 362-19-73 (доб. 3-62)</span>
+      </div>
+      <button class="btn-vision" onclick="toggleVision()">👁 Версия для слабовидящих (ГОСТ Р 52872-2019)</button>
+    </div>
+  </div>
+  <header>
+    <div class="container header-main">
+      <a href="#" class="logo">
+        <div class="logo-icon">Ψ</div>
+        <div class="logo-text">
+          <strong>«И вас вылечат»</strong>
+          <span>ООО «Клиника ментального здоровья „И вас вылечат“»</span>
+        </div>
+      </a>
+      <nav>
+        <a href="#services">Услуги и цены</a>
+        <a href="#doctors">Медперсонал</a>
+        <a href="#legal-info">Сведения о МО (ПП № 736)</a>
+        <a href="#branches">Филиалы</a>
+      </nav>
+      <div class="header-actions">
+        <button class="btn btn-outline" onclick="openModal('chatModal')">Онлайн-чат</button>
+        <button class="btn" onclick="openModal('bookingModal')">Запись на приём</button>
+      </div>
+    </div>
+  </header>
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge">Лицензированная медицинская организация • Приказ МЗ № 118н</span>
+        <h1>«И тебя вылечат... И меня вылечат... И вас вылечат!»</h1>
+        <p>Амбулаторная психотерапевтическая и психиатрическая помощь в соответствии с клиническими рекомендациями Минздрава РФ. Строгое соблюдение врачебной тайны (ст. 13 ФЗ № 323-ФЗ).</p>
+        <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+          <button class="btn" onclick="openModal('bookingModal')">Записаться на приём</button>
+          <a href="#legal-info" class="btn btn-outline">Реестр лицензий и реквизиты</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <h3>Выписка из реестра лицензий (ЕГИСЗ)</h3>
+        <p style="margin-top: 8px;"><strong>Регистрационный номер:</strong> Л041-01137-77/00197301</p>
+        <p style="margin-top: 6px;"><strong>Дата предоставления:</strong> 17.09.2022 г. (срок действия: бессрочно)</p>
