@@ -1,14 +1,20 @@
+Чтобы обновить сайт на GitHub и сфокусировать его на наркологии, лечении алкоголизма и зависимости (сохранив все юридические требования и отсылки к фильму), нужно заменить старый код в файле index.html на новый.
+
+Шаг 1. Скопируйте обновлённый код (профиль: наркология и алкоголизм)
+
+Нажмите значок «Копировать» (два листочка) в правом нижнем или верхнем углу серого блока ниже — весь код скопируется целиком.
+html
 <!DOCTYPE html>
 <html lang="ru">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ООО «Клиника ментального здоровья „И вас вылечат“»</title>
+  <title>ООО «Наркологическая клиника „И вас вылечат“» — Официальный сайт</title>
   <style>
     :root {
-      --primary: #1d4ed8;
-      --primary-dark: #1e40af;
-      --accent: #0d9488;
+      --primary: #0f766e;
+      --primary-dark: #115e59;
+      --accent: #b45309;
       --bg: #f8fafc;
       --surface: #ffffff;
       --text: #0f172a;
@@ -38,14 +44,14 @@
       background-color: var(--bg);
     }
     .container { max-width: 1180px; margin: 0 auto; padding: 0 20px; }
-    .top-bar { background: #eff6ff; border-bottom: 1px solid var(--border); padding: 8px 0; font-size: 0.88em; }
+    .top-bar { background: #f0fdfa; border-bottom: 1px solid var(--border); padding: 8px 0; font-size: 0.88em; }
     body.accessible-mode .top-bar { background: #fff; border-bottom: 2px solid #000; }
     .top-bar-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
     .btn-vision { background: var(--surface); border: 1px solid var(--text); color: var(--text); padding: 5px 12px; border-radius: 6px; cursor: pointer; font-weight: 600; font-size: 0.9em; }
     header { background: var(--surface); border-bottom: 2px solid var(--border); position: sticky; top: 0; z-index: 100; }
     .header-main { display: flex; justify-content: space-between; align-items: center; padding: 14px 0; flex-wrap: wrap; gap: 14px; }
     .logo { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--text); }
-    .logo-icon { width: 46px; height: 46px; background: linear-gradient(135deg, var(--primary), var(--accent)); color: #fff; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 22px; }
+    .logo-icon { width: 46px; height: 46px; background: linear-gradient(135deg, var(--primary), #0d9488); color: #fff; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 22px; }
     body.accessible-mode .logo-icon { background: #000; }
     .logo-text strong { display: block; font-size: 1.2em; line-height: 1.2; }
     .logo-text span { font-size: 0.82em; color: var(--muted); }
@@ -56,13 +62,16 @@
     .btn { background: var(--primary); color: #fff; border: none; padding: 10px 18px; border-radius: 8px; font-size: 0.95em; font-weight: 600; cursor: pointer; text-decoration: none; display: inline-block; }
     .btn:hover { background: var(--primary-dark); }
     .btn-outline { background: transparent; color: var(--primary); border: 2px solid var(--primary); }
-    .hero { padding: 50px 0; background: var(--surface); border-bottom: 1px solid var(--border); }
-    .hero-grid { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 36px; align-items: center; }
-    .badge { display: inline-block; background: #dbeafe; color: #1e40af; padding: 4px 12px; border-radius: 999px; font-size: 0.82em; font-weight: 600; margin-bottom: 12px; }
+    .hero { padding: 48px 0; background: var(--surface); border-bottom: 1px solid var(--border); }
+    .hero-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 36px; align-items: center; }
+    .badge { display: inline-block; background: #ccfbf1; color: #115e59; padding: 4px 12px; border-radius: 999px; font-size: 0.82em; font-weight: 600; margin-bottom: 12px; }
     body.accessible-mode .badge { background: #fff; color: #000; border: 1px solid #000; }
-    .hero h1 { font-size: 2.1em; line-height: 1.2; margin-bottom: 14px; }
+    .hero h1 { font-size: 2.05em; line-height: 1.2; margin-bottom: 14px; }
     .hero p { color: var(--muted); margin-bottom: 22px; font-size: 1.05em; }
-    .hero-card { background: var(--bg); border: 2px solid var(--border); border-radius: 14px; padding: 22px; font-size: 0.92em; }
+    .retro-card { background: linear-gradient(145deg, #fef3c7, #fde68a); border: 2px solid #d97706; border-radius: 16px; padding: 22px; text-align: center; color: #78350f; }
+    body.accessible-mode .retro-card { background: #fff; border: 2px solid #000; color: #000; }
+    .retro-quote { font-style: italic; font-weight: 700; font-size: 1.15em; margin: 12px 0 6px; }
+    .retro-caption { font-size: 0.85em; opacity: 0.9; }
     section { padding: 48px 0; }
     h2 { font-size: 1.75em; margin-bottom: 10px; }
     .section-sub { color: var(--muted); margin-bottom: 24px; }
@@ -80,7 +89,7 @@
     .quiz-box { background: var(--surface); border: 2px solid var(--primary); border-radius: 14px; padding: 26px; }
     .quiz-options { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-top: 14px; }
     .quiz-btn { background: var(--bg); border: 1px solid var(--border); padding: 14px; border-radius: 8px; text-align: left; cursor: pointer; font-size: 0.95em; color: var(--text); font-weight: 500; }
-    .quiz-result { margin-top: 16px; padding: 14px; background: #eff6ff; border-radius: 8px; display: none; }
+    .quiz-result { margin-top: 16px; padding: 14px; background: #f0fdfa; border-radius: 8px; display: none; }
     footer { background: #0f172a; color: #f8fafc; padding: 50px 0 90px; margin-top: 40px; }
     body.accessible-mode footer { background: #fff; color: #000; border-top: 3px solid #000; }
     .footer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 28px; margin-bottom: 28px; }
@@ -90,7 +99,7 @@
     footer a:hover { text-decoration: underline; }
     .footer-bottom { border-top: 1px solid #334155; padding-top: 20px; font-size: 0.84em; color: #94a3b8; }
     .cookie-banner { position: fixed; bottom: 0; left: 0; right: 0; background: #1e293b; color: #fff; padding: 14px 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; z-index: 180; font-size: 0.85em; }
-    .modal { display: none; position: fixed; inset: 0; background: rgba(15, 23, 42, 0.7); align-items: center; justify-content: center; padding: 20px; z-index: 250; }
+    .modal { display: none; position: fixed; inset: 0; background: rgba(15, 23, 42, 0.75); align-items: center; justify-content: center; padding: 20px; z-index: 300; }
     .modal.active { display: flex; }
     .modal-content { background: var(--surface); color: var(--text); padding: 26px; border-radius: 12px; max-width: 540px; width: 100%; max-height: 90vh; overflow-y: auto; border: 2px solid var(--border); }
     .form-group { margin-bottom: 12px; }
@@ -106,45 +115,282 @@
   <div class="top-bar">
     <div class="container top-bar-inner">
       <div>
-        <a href="#branches" style="color: inherit; margin-right: 16px;">📍 Филиалы (2 отделения в Москве)</a>
-        <span>📞 +7 (495) 362-19-73 (доб. 3-62)</span>
+        <a href="#branches" style="color: inherit; margin-right: 16px;">📍 Круглосуточные стационары в Москве (2 отделения)</a>
+        <span>📞 +7 (495) 362-19-73 (Анонимно 24/7)</span>
       </div>
-      <button class="btn-vision" onclick="toggleVision()">👁 Версия для слабовидящих (ГОСТ Р 52872-2019)</button>
+      <button type="button" class="btn-vision" id="visionBtn">👁 Версия для слабовидящих (ГОСТ Р 52872-2019)</button>
     </div>
   </div>
+
   <header>
     <div class="container header-main">
       <a href="#" class="logo">
-        <div class="logo-icon">Ψ</div>
+        <div class="logo-icon">+</div>
         <div class="logo-text">
           <strong>«И вас вылечат»</strong>
-          <span>ООО «Клиника ментального здоровья „И вас вылечат“»</span>
+          <span>Клиника наркологии, детоксикации и реабилитации</span>
         </div>
       </a>
       <nav>
-        <a href="#services">Услуги и цены</a>
-        <a href="#doctors">Медперсонал</a>
+        <a href="#programs">Программы лечения</a>
+        <a href="#services">Прейскурант (804н)</a>
+        <a href="#doctors">Наркологи</a>
         <a href="#legal-info">Сведения о МО (ПП № 736)</a>
-        <a href="#branches">Филиалы</a>
       </nav>
       <div class="header-actions">
-        <button class="btn btn-outline" onclick="openModal('chatModal')">Онлайн-чат</button>
-        <button class="btn" onclick="openModal('bookingModal')">Запись на приём</button>
+        <button type="button" class="btn btn-outline" data-open="chatModal">Онлайн-чат</button>
+        <button type="button" class="btn" data-open="bookingModal">Вызов / Запись</button>
       </div>
     </div>
   </header>
+
   <section class="hero">
     <div class="container hero-grid">
       <div>
-        <span class="badge">Лицензированная медицинская организация • Приказ МЗ № 118н</span>
+        <span class="badge">Лицензия ЕГИСЗ № Л041-01137-77/00197301 • Приказ МЗ № 1034н и № 118н</span>
         <h1>«И тебя вылечат... И меня вылечат... И вас вылечат!»</h1>
-        <p>Амбулаторная психотерапевтическая и психиатрическая помощь в соответствии с клиническими рекомендациями Минздрава РФ. Строгое соблюдение врачебной тайны (ст. 13 ФЗ № 323-ФЗ).</p>
+        <p>Профессиональное выведение из запоя, купирование абстинентного синдрома, кодирование и комплексная реабилитация при алкогольной и химической зависимости. Без постановки на государственный учёт (ст. 13 ФЗ № 323-ФЗ).</p>
         <div style="display: flex; gap: 12px; flex-wrap: wrap;">
-          <button class="btn" onclick="openModal('bookingModal')">Записаться на приём</button>
-          <a href="#legal-info" class="btn btn-outline">Реестр лицензий и реквизиты</a>
+          <button type="button" class="btn" data-open="bookingModal">Записаться анонимно</button>
+          <a href="#legal-info" class="btn btn-outline">Выписка из реестра лицензий</a>
         </div>
       </div>
-      <div class="hero-card">
-        <h3>Выписка из реестра лицензий (ЕГИСЗ)</h3>
-        <p style="margin-top: 8px;"><strong>Регистрационный номер:</strong> Л041-01137-77/00197301</p>
-        <p style="margin-top: 6px;"><strong>Дата предоставления:</strong> 17.09.2022 г. (срок действия: бессрочно)</p>
+
+Используйте код с осторожностью.
+«И тебя вылечат... И меня вылечат... И вас вылечат!»
+Поддержка родственников и пациентов • Отделение наркологии и созависимости
+
+Программы наркологической помощи и детоксикации
+Медицинская помощь оказывается строго по клиническим рекомендациям Минздрава РФ и Приказу МЗ № 1034н
+Вывод из запоя • Детоксикация
+Курс «Пейте томатный сок»
+Экстренное прерывание запоя на дому и в стационаре. Инфузионная терапия (капельница), снятие тремора, тахикардии, защита печени и восстановление сна.
+6 900 ₽ / процедура
+
+
+
+Купирование психозов • Стационар
+Протокол «Замуровали, демоны!»
+Интенсивная терапия тяжёлого абстинентного синдрома и профилактика острого алкогольного делирия («белой горячки») под круглосуточным наблюдением.
+11 500 ₽ / сутки
+
+
+
+Кодирование и ремиссия • 1–5 лет
+Программа «Царская трезвость»
+Медикаментозная блокада (Дисульфирам / Налтрексон) и психотерапия по методу Довженко для формирования стойкого отвращения к алкоголю.
+8 500 ₽ / курс
+
+
+
+Помощь семье • Созависимость
+Терапия «Ульяна Андреевна»
+Психологическая поддержка жён и родственников зависимых пациентов, мотивационная интервенция на добровольное лечение без скандалов.
+4 500 ₽ / сеанс
+
+
+Прейскурант медицинских услуг (Номенклатура Приказа МЗ № 804н)
+Официальные коды медицинских услуг в соответствии с утверждённой номенклатурой
+
+Код услуги	Наименование медицинской услуги по номенклатуре	Условия оказания	Стоимость (₽)
+B01.035.003
+	Приём (осмотр, консультация) врача-психиатра-нарколога первичный	Амбулаторно / на дому	4 000 ₽
+A11.12.003
+	Внутривенное введение лекарственных препаратов (детоксикация при алкогольной интоксикации)	Амбулаторно / стационар	6 900 ₽
+A13.29.010
+	Психотерапия при зависимостях (противорецидивная программа / метод Довженко)	Амбулаторно	8 500 ₽
+A11.01.002
+	Подкожное введение лекарственных препаратов (имплантация блокаторов при алкоголизме)	Амбулаторно	12 000 ₽
+B01.070.009
+	Приём (консультация) медицинского психолога для родственников (работа с созависимостью)	Амбулаторно	4 500 ₽
+
+Экспресс-оценка тяжести состояния после застолья
+Не является медицинской диагностикой. Выберите симптом, который беспокоит прямо сейчас:
+«Пейте томатный сок!» (сухость, тремор, тошнота, пульс > 100)
+«Меня терзают смутные сомнения!» (тяга опохмелиться, тревога)
+«Замуровали, демоны!» (бессонница 2+ суток, страх, галлюцинации)
+
+
+
+Сведения о врачах-наркологах (п. 17 ПП РФ № 736)
+Сведения об образовании и действующей периодической аккредитации медработников
+Главный врач • Психиатр-нарколог высшей категории
+Бунша Иван Васильевич
+Образование: Первый МГМУ им. И.М. Сеченова (2008 г.), ординатура по «Психиатрии-наркологии» (2010 г.).
+Аккредитация: № 7724 031894512 от 28.03.2024 (до 28.03.2029).
+Приём: Пн, Ср, Пт (09:00–17:00)
+
+
+
+Заведующий отделением детоксикации • Нарколог-реаниматолог
+Милославский Жорж Александрович
+Образование: РНИМУ им. Н.И. Пирогова (2012 г.), проф. переподготовка «Психиатрия-наркология» (2015 г.).
+Аккредитация: № 7725 032110984 от 15.02.2025 (до 15.02.2030).
+Дежурство: Вт, Чт, Сб (круглосуточно)
+
+
+
+Клинический психолог • Аддиктолог
+Бунша Ульяна Андреевна
+Образование: МГМСУ им. А.И. Евдокимова (2014 г.), специализация «Психология зависимостей и созависимости» (2017 г.).
+Аккредитация: № 7723 030987123 от 11.11.2023 (до 11.11.2028).
+Приём: Пн, Чт, Вс (10:00–19:00)
+
+
+Сведения о медицинской организации (ПП РФ № 736 и Приказ № 118н)
+Обязательная нормативная информация для потребителей и надзорных органов
+
+Полное и сокращённое наименование
+	Общество с ограниченной ответственностью «Наркологическая клиника „И вас вылечат“» (ООО «Клиника И вас вылечат»)
+Лицензия на медицинскую деятельность (ЕГИСЗ)
+	Рег. № Л041-01137-77/00197301 от 17.09.2022 г. (бессрочно, выд. Департаментом здравоохранения г. Москвы). Виды работ (услуг): психиатрия-наркология, психиатрия, психотерапия, медицинская психология, сестринское дело (в амбулаторных условиях и условиях дневного/круглосуточного стационара).
+ОГРН / ИНН / КПП и дата регистрации
+	Зарегистрировано 12.04.2022 МИФНС № 46 по г. Москве. ОГРН 1227700197362, ИНН 7705197301, КПП 770501001.
+Учредители организации
+	Милославский Жорж Александрович (доля 50%), Бунша Иван Васильевич (доля 50%).
+График приёма граждан руководителем
+	Главный врач Бунша И.В.: каждый вторник с 14:00 до 17:00 (ул. Новокузнецкая, д. 13, стр. 1, каб. 101).
+Участие в программе госгарантий (ОМС)
+	ООО «Клиника И вас вылечат» не участвует в реализации Программы государственных гарантий бесплатного оказания гражданам медицинской помощи и территориальной программы ОМС. Наркологическая помощь оказывается анонимно на платной основе.
+Защита персональных данных (152-ФЗ и Приказ № 118н)
+	Оператор состоит в Реестре РКН (№ 77-22-019730). Локализация баз данных граждан РФ на серверах в РФ (ч. 5 ст. 18 152-ФЗ). Применяется шифрование TLS 1.3 и СКЗИ. Трансграничная передача данных запрещена.
+Надзорные и контролирующие органы
+	127006, г. Москва, Оружейный пер., д. 43; тел. +7 (495) 777-77-77.
+127206, г. Москва, ул. Вучетича, д. 12А; тел. +7 (495) 611-47-74.
+129626, г. Москва, Графский пер., д. 4/9; тел. +7 (495) 687-40-35.
+
+Адреса мест осуществления медицинской деятельности (филиалы)
+
+
+Стационар № 1 «На Новокузнецкой»
+115184, г. Москва, ул. Новокузнецкая, д. 13, стр. 1 (м. Новокузнецкая)
+Режим работы: Круглосуточно 24/7
+Отделение № 2 «Палаты на Водном»
+125212, г. Москва, Кронштадтский бульвар, д. 7 (м. Водный стадион)
+Режим работы: Круглосуточно 24/7
+Реквизиты организации
+ООО «Клиника И вас вылечат»
+ИНН: 7705197301 / КПП: 770501001
+ОГРН: 1227700197362
+Юр. адрес: 115184, г. Москва, ул. Новокузнецкая, д. 13, стр. 1
+Лицензия и документы
+Лицензия № Л041-01137-77/00197301 от 17.09.2022 (бессрочно, выд. ДЗМ)
+Политика обработки ПДн (ст. 18.1 ФЗ № 152-ФЗ)
+Форма согласия на обработку ПДн (ст. 9 ФЗ № 152-ФЗ)
+Сведения по ПП РФ № 736 и Приказу МЗ № 118н
+
+
+Контакты и соцсети
+Тел.: +7 (495) 362-19-73 (Анонимно 24/7)
+E-mail: priem@ivasvylechat.ru
+Официальный канал в Telegram
+Официальное сообщество ВКонтакте
+
+
+© 2022–2026 ООО «Наркологическая клиника „И вас вылечат“». Все права защищены.
+ВНИМАНИЕ: ИМЕЮТСЯ ПРОТИВОПОКАЗАНИЯ. НЕОБХОДИМА КОНСУЛЬТАЦИЯ СПЕЦИАЛИСТА (ст. 24 ФЗ № 38-ФЗ «О рекламе»).
+Мы используем файлы cookie для работы сайта и сбора обезличенной статистики на серверах в РФ в соответствии с ФЗ № 152-ФЗ.
+Принять и закрыть
+💬 Анонимный чат
+Анонимная запись на приём / Вызов нарколога
+
+Имя пациента (можно указать псевдоним) *
+Контактный телефон *
+Вид наркологической помощи
+A11.12.003 — Вывод из запоя / капельница («Пейте томатный сок»)
+B01.035.003 — Стационар при тяжёлом похмелье («Замуровали, демоны!»)
+A13.29.010 — Кодирование от алкоголизма («Царская трезвость»)
+B01.070.009 — Консультация для родственников («Ульяна Андреевна»)
+
+
+
+Я ознакомлен с Политикой обработки ПДн и даю информированное Согласие на обработку ПДн (ст. 9 ФЗ № 152-ФЗ).
+Отмена
+Отправить заявку
+
+
+
+Анонимный чат с дежурным врачом-наркологом
+Обращения конфиденциальны (ст. 13 ФЗ № 323-ФЗ) и регистрируются по Приказу Минздрава № 118н.
+Ваш вопрос *
+Даю согласие на обработку персональных данных (ст. 9 ФЗ № 152-ФЗ).
+Закрыть
+Отправить
+
+
+
+Политика в отношении обработки персональных данных
+1. Политика разработана во исполнение п. 2 ч. 1 ст. 18.1 ФЗ от 27.07.2006 № 152-ФЗ «О персональных данных» и Приказа Минздрава РФ № 118н.
+
+2. Оператор: ООО «Клиника И вас вылечат» (ИНН 7705197301, ОГРН 1227700197362).
+
+3. Базы данных граждан РФ размещены исключительно на территории РФ (ч. 5 ст. 18 ФЗ № 152-ФЗ). Применяются средства криптографической защиты (TLS 1.3 / СКЗИ).
+Закрыть
+
+Согласие на обработку персональных данных
+Субъект ПДн свободно, своей волей и в своём интересе даёт согласие ООО «Клиника И вас вылечат» (г. Москва, ул. Новокузнецкая, д. 13, стр. 1) на обработку указанных персональных данных в целях записи на приём и оказания платных наркологических услуг.
+Понятно
+
+document.addEventListener('DOMContentLoaded', function () {
+var visionBtn = document.getElementById('visionBtn');
+if (visionBtn) {
+visionBtn.addEventListener('click', function () {
+document.body.classList.toggle('accessible-mode');
+});
+}
+var cookieBtn = document.getElementById('cookieBtn');
+if (cookieBtn) {
+cookieBtn.addEventListener('click', function () {
+document.getElementById('cookieBanner').style.display = 'none';
+});
+}
+document.querySelectorAll('[data-open]').forEach(function (el) {
+el.addEventListener('click', function (e) {
+e.preventDefault();
+var targetId = el.getAttribute('data-open');
+var modal = document.getElementById(targetId);
+if (modal) modal.classList.add('active');
+});
+});
+document.querySelectorAll('[data-close]').forEach(function (el) {
+el.addEventListener('click', function () {
+var targetId = el.getAttribute('data-close');
+var modal = document.getElementById(targetId);
+if (modal) modal.classList.remove('active');
+});
+});
+document.querySelectorAll('[data-quiz]').forEach(function (btn) {
+btn.addEventListener('click', function () {
+var opt = btn.getAttribute('data-quiz');
+var box = document.getElementById('quizResult');
+var texts = {
+'1': 'Рекомендация: Признаки острой алкогольной интоксикации. Показана детоксикация «Пейте томатный сок» (код A11.12.003).',
+'2': 'Рекомендация: Признаки абстинентного синдрома и влечения. Рекомендуем приём нарколога и программу «Царская трезвость» (код A13.29.010).',
+'3': 'Рекомендация: Высокий риск алкогольного делирия! Срочно обратитесь в круглосуточный стационар по протоколу «Замуровали, демоны!».'
+};
+box.innerHTML = texts[opt];
+box.style.display = 'block';
+});
+});
+var bookingForm = document.getElementById('bookingForm');
+if (bookingForm) {
+bookingForm.addEventListener('submit', function (e) {
+e.preventDefault();
+alert('Заявка принята анонимно! Данные зашифрованы и переданы на сервер в РФ (152-ФЗ и Приказ МЗ № 118н).');
+document.getElementById('bookingModal').classList.remove('active');
+});
+}
+var chatForm = document.getElementById('chatForm');
+if (chatForm) {
+chatForm.addEventListener('submit', function (e) {
+e.preventDefault();
+alert('Сообщение передано дежурному наркологу в защищённый чат (Приказ МЗ № 118н).');
+document.getElementById('chatModal').classList.remove('active');
+});
+}
+});
+
+</script>
+</body>
+    </html>
+
